@@ -225,6 +225,7 @@
     background: #fff; border: 1px solid var(--line); border-radius: 12px;
     transition: transform .25s ease, box-shadow .25s ease;
   }
+  .entry.with-logo:has(> .detail) .logo { align-self: start; }
   .entry.with-logo .logo-icon { display: grid; place-items: center; color: var(--blue); font-size: 1.35rem; }
   .entry.with-logo:hover .logo { transform: scale(1.08); box-shadow: 0 6px 14px rgba(15, 47, 107, .12); }
   .entry.with-logo .title { grid-column: 2; }
