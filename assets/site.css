@@ -39,6 +39,7 @@
   main { width: 100%; max-width: 920px; padding: 56px 56px 64px; min-width: 0; }
 
   /* ---------- Profile (sidebar) ---------- */
+  .profile { padding-top: 24px; }
   .photo {
     width: 168px; height: 168px; display: block;
     border-radius: 50%; object-fit: cover; object-position: center;
@@ -51,10 +52,14 @@
     font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.15;
     margin: 22px 0 4px; letter-spacing: -0.01em; color: #fff;
   }
-  .creds { color: var(--yellow); font-size: .88rem; letter-spacing: .06em; margin: 0; font-weight: 500; }
+  .creds {
+    list-style: none; margin: 12px 0 0; padding: 1px 0 1px 12px;
+    border-left: 2px solid var(--yellow);
+    color: var(--yellow); font-size: .88rem; line-height: 1.65; letter-spacing: .04em; font-weight: 500;
+  }
   .role { margin: 16px 0 0; font-weight: 600; }
-  .creds, .role { text-wrap: balance; }
-  .creds span, .role span { white-space: nowrap; }
+  .role { text-wrap: balance; }
+  .role span { white-space: nowrap; }
   .links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
   .links a:first-child { grid-column: 1 / -1; }
   .links a {
@@ -299,7 +304,8 @@
   @media (max-width: 900px) {
     .layout { display: block; }
     .aside { display: contents; }
-    .profile { background: var(--navy); color: #fff; text-align: center; padding: 36px 16px 28px; }
+    .profile { background: var(--navy); color: #fff; text-align: center; padding: 64px 16px 28px; }
+    .creds { border-left: 0; padding: 0; }
     .photo { margin: 0 auto; width: 144px; height: 144px; }
     h1 { font-size: 1.8rem; }
     .links { max-width: 300px; margin-left: auto; margin-right: auto; }
@@ -347,7 +353,7 @@
     .aside, .profile { position: static; height: auto; overflow: visible; padding: 0; background: none; color: #000; text-align: left; }
     .photo { margin: 0; }
     h1, .role { color: #000; }
-    .creds { color: #444; }
+    .creds { color: #444; border-color: #bbb; }
     .photo { box-shadow: none; }
     .toc, .links, .actions, .more > summary, .topic-panel, .to-top, .copy { display: none; }
     main { padding: 16px 0 0; max-width: none; }
