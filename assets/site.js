@@ -98,6 +98,10 @@
     contact.dataset.shown = '1';
   };
   contact.querySelector('.reveal').addEventListener('click', revealEmails);
+  document.querySelector('.email-link').addEventListener('click', () => {
+    revealEmails();
+    document.getElementById('contact').classList.add('in');
+  });
 
   // Contact: copy an email address to the clipboard.
   document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
