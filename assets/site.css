@@ -53,6 +53,8 @@
   }
   .creds { color: var(--yellow); font-size: .88rem; letter-spacing: .06em; margin: 0; font-weight: 500; }
   .role { margin: 16px 0 0; font-weight: 600; }
+  .creds, .role { text-wrap: balance; }
+  .creds span, .role span { white-space: nowrap; }
   .links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
   .links a:first-child { grid-column: 1 / -1; }
   .links a {
@@ -355,6 +357,7 @@
   }
 
   /* Language switch (English / Chinese) and Chinese fonts */
+  html:lang(ja) { --sans: Arial, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; --serif: var(--sans); }
   html:lang(zh) { --sans: Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; --serif: var(--sans); }
   .profile { position: relative; }
   .lang-switch {
