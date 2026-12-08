@@ -276,6 +276,12 @@
   .more[open] > summary i { transform: rotate(180deg); }
   .more[open] > summary .closed, .more:not([open]) > summary .opened { display: none; }
   .more[open] > .entries { animation: drop .3s ease; margin-top: 6px; }
+  .course-list > summary { margin-top: 6px; padding: 4px 12px; font-size: .8rem; }
+  .course-groups { margin-top: 4px; }
+  .course-topic { margin: 10px 0 2px; font-size: .86rem; font-weight: 600; color: var(--navy); }
+  .course-names { margin: 0; padding-left: 18px; }
+  .course-names li { margin: 2px 0; }
+  .more[open] > .course-groups { animation: drop .3s ease; }
 
   /* ---------- Publications ---------- */
   .pubs { list-style: none; margin: 0; padding: 0 18px 8px; }
@@ -360,7 +366,8 @@
     h1, .role { color: #000; }
     .creds { color: #444; border-color: #bbb; }
     .photo { box-shadow: none; }
-    .toc, .links, .actions, .more > summary, .topic-panel, .to-top, .copy { display: none; }
+    .toc, .links, .entry .actions, .more > summary, .topic-panel, .to-top, .copy { display: none; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
     main { padding: 16px 0 0; max-width: none; }
     .card, .entry, .pubs li { break-inside: avoid; }
     h2, h3 { break-after: avoid; }
@@ -423,3 +430,131 @@
     .features { grid-template-columns: 1fr; }
   }
   @media print { .feature { break-inside: avoid; } }
+
+  /* ---------- Export CV (PDF) ---------- */
+  .export-only, .export-url { display: none; }
+  footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .export-btn {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px;
+    border: 1px solid var(--line); border-radius: 999px; background: #fff;
+    color: var(--muted); font: inherit; font-size: .8rem; cursor: pointer;
+    transition: border-color .2s, color .2s;
+  }
+  .export-btn:hover { border-color: var(--blue); color: var(--blue); }
+  @media (hover: none) and (pointer: coarse) { .export-btn { display: none; } }   /* computers only */
+  .export-dialog {
+    width: min(380px, calc(100vw - 32px)); border: 0; border-radius: 16px; padding: 24px;
+    box-shadow: 0 24px 60px rgba(15, 47, 107, .3); color: var(--ink);
+  }
+  .export-dialog::backdrop { background: rgba(15, 47, 107, .45); }
+  .export-dialog h4 { margin: 0 0 6px; color: var(--navy); font-size: 1.15rem; }
+  .export-dialog p { margin: 0 0 14px; font-size: .9rem; color: var(--muted); line-height: 1.5; }
+  .export-dialog .field { display: grid; gap: 6px; margin-bottom: 14px; font-size: .85rem; font-weight: 600; }
+  .export-dialog .field[hidden] { display: none; }
+  .export-dialog input[type=password] {
+    padding: 10px 12px; border: 1px solid var(--blue-line); border-radius: 10px;
+    font: inherit; font-size: 1rem; letter-spacing: .15em;
+  }
+  .export-dialog input[type=password]:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+  .export-dialog .export-error { color: #b42318; font-weight: 600; }
+  .export-dialog .export-hint { font-size: .82rem; }
+  .export-actions { display: flex; justify-content: flex-end; gap: 8px; }
+  .export-actions button { padding: 8px 18px; border-radius: 999px; font: inherit; font-size: .9rem; cursor: pointer; }
+  .btn-cancel { border: 1px solid var(--line); background: #fff; color: var(--ink); }
+  .btn-export { border: 1px solid var(--navy); background: var(--navy); color: #fff; }
+  .btn-export:hover { background: var(--blue); border-color: var(--blue); }
+
+  @page { size: A4; margin: 14mm 15mm 16mm; }
+  @media print {
+    .export-btn, .export-dialog { display: none !important; }
+
+    /* The CV layout, only when exported with the password */
+    html.exporting { font-size: 9.6pt; }
+    html.exporting * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html.exporting body { background: #fff; color: #111; }
+    html.exporting .layout, html.exporting .aside { display: block; }
+    html.exporting main { width: auto; max-width: none; padding: 0; }
+    html.exporting section { padding: 0 0 12pt; }
+    html.exporting #featured, html.exporting #contact, html.exporting footer, html.exporting .screen-only,
+    html.exporting .course-list, html.exporting #about .tags, html.exporting #publications > .note,
+    html.exporting .pub-group > summary .count { display: none !important; }
+    html.exporting .export-only { display: block; }
+
+    html.exporting .profile {
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto 1fr;
+      column-gap: 18pt; align-items: start;
+      margin: 0 0 12pt; padding: 0 0 10pt; border-bottom: 1.5pt solid var(--navy);
+      background: none; color: #111; text-align: left;
+    }
+    html.exporting .profile > * { grid-column: 1; }
+    html.exporting .photo { grid-column: 2; grid-row: 1 / span 4; align-self: center; width: 80pt; height: 80pt; margin: 0; border-width: 2pt; box-shadow: none; }
+    html.exporting h1 { order: 1; margin: 0; font-size: 22pt; line-height: 1.1; color: var(--navy); }
+    html.exporting h1 .name-en { margin-top: 2pt; font-size: 11pt; color: var(--muted); }
+    html.exporting .profile .role { order: 2; margin: 4pt 0 0; color: var(--blue); font-size: 11.5pt; font-weight: 600; }
+    html.exporting .creds { order: 3; display: block; margin: 4pt 0 0; padding: 0; border: 0; color: var(--muted); font-size: 9.5pt; letter-spacing: 0; line-height: 1.4; }
+    html.exporting .creds li { display: inline; }
+    html.exporting .creds li + li::before { content: "  ·  "; white-space: pre; color: #aaa; }
+    html.exporting .profile .export-contact {
+      grid-row: 4; display: flex; flex-wrap: wrap; gap: 3pt 14pt; align-self: start;
+      margin-top: 8pt; padding: 5pt 8pt; border-radius: 6pt; background: var(--surface);
+      font-size: 9pt; line-height: 1.4;
+    }
+    html.exporting .export-contact a { white-space: nowrap; color: var(--ink); }
+    html.exporting .export-contact i { width: 11pt; margin-right: 4pt; text-align: center; color: var(--blue); }
+    html.exporting .pubs a { color: var(--blue); }
+
+    html.exporting h2 { margin: 0 0 6pt; font-size: 13pt; color: var(--navy); }
+    html.exporting h3 { margin: 8pt 0 3pt; font-size: 8.8pt; }
+    html.exporting .lead { margin: 0 0 3pt; font-size: 10pt; }
+    html.exporting .export-topics { margin: 0; font-size: 9.5pt; }
+
+    html.exporting .cards { gap: 5pt 18pt; }
+    html.exporting .card { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; transform: none; }
+    html.exporting .skill { display: flex; align-items: flex-start; gap: 8pt; }
+    html.exporting .skill .icon { width: 20pt; height: 20pt; border-radius: 5pt; font-size: 9pt; transform: none; }
+    html.exporting .card h4 { margin: 0 0 1pt; font-size: 10pt; }
+    html.exporting .card p { color: #333; font-size: 9.2pt; }
+    html.exporting .card-head { margin: 0 0 2pt; gap: 6pt; }
+    html.exporting .card-logo { width: 18pt; height: 18pt; padding: 1.5pt; border-radius: 4pt; transform: none; }
+    html.exporting .card .tags {
+      display: flex; flex-wrap: wrap; column-gap: .35em; margin: 0; padding: 0; list-style: none; font-size: 9.2pt;
+    }
+    html.exporting .courses { margin: 0; padding-left: 12pt; font-size: 9.2pt; }   /* one course per line, as on the website */
+    html.exporting .courses li { margin: 0 0 1pt; }
+    html.exporting .card .tags { margin-top: 2pt; }
+    html.exporting .card .tags li:not(:last-child)::after { content: ","; }
+    html.exporting .card .tag { padding: 0; border: 0; border-radius: 0; background: none; color: var(--blue); font: inherit; }
+    html.exporting .card-links { margin-top: 2pt; gap: 1pt 12pt; font-size: 8.8pt; }   /* software links stay clickable in the PDF */
+    html.exporting .card-links a { color: var(--blue); }
+    html.exporting .export-url { display: inline; color: #333; }
+
+    html.exporting .entry {
+      grid-template-columns: minmax(0, 1fr) auto; column-gap: 12pt;
+      margin: 0; padding: 4pt 0; border-radius: 0; border-bottom: .5pt solid var(--line);
+    }
+    html.exporting .entry.with-logo { grid-template-columns: 26pt minmax(0, 1fr) auto; column-gap: 9pt; }
+    html.exporting .entry.with-logo .logo {
+      grid-column: 1; grid-row: 1 / span 4; align-self: start;
+      width: 26pt; height: 26pt; padding: 2pt; border-radius: 6pt; box-shadow: none; transform: none;
+    }
+    html.exporting .entry.with-logo .logo-icon { font-size: 11pt; }
+    html.exporting .entry.with-logo .title { grid-column: 2; }
+    html.exporting .entry.with-logo .when { grid-column: 3; }
+    html.exporting .entry.with-logo .sub, html.exporting .entry.with-logo .detail { grid-column: 2 / -1; }
+    html.exporting .entry .title { font-size: 9.8pt; }
+    html.exporting .entry .when, html.exporting .entry .sub, html.exporting .entry .detail { font-size: 9pt; }
+    html.exporting .entry .sub { color: #444; }
+
+    html.exporting .export-key { margin: 0 0 2pt; color: var(--muted); font-size: 8.8pt; }
+    html.exporting .pub-group { margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+    html.exporting .pub-group > summary {   /* each theme starts with a shaded bar, so groups stand apart */
+      display: block; margin: 12pt 0 4pt; padding: 3.5pt 8pt; break-after: avoid;
+      background: var(--surface); border-left: 2.5pt solid var(--yellow); border-radius: 0 4pt 4pt 0;
+      font-size: 8.8pt; font-weight: 600; text-transform: uppercase; letter-spacing: .09em; color: var(--blue);
+    }
+    html.exporting .export-key + .pub-group > summary { margin-top: 5pt; }
+    html.exporting .pub-group > summary::after { display: none; }
+    html.exporting .pubs { padding: 0; }
+    html.exporting .pubs li { grid-template-columns: 30pt minmax(0, 1fr); gap: 6pt; padding: 2.5pt 0; border: 0; font-size: 9pt; }
+    html.exporting .pubs .yr { font-size: 8.8pt; }
+  }

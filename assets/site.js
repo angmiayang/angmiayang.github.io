@@ -117,9 +117,94 @@
     setTimeout(() => { b.classList.remove('done'); i.className = old; }, 1500);
   }));
 
+  // Export CV (PDF), for the owner only. The page holds no password, only a salted
+  // PBKDF2 hash of it, so the password itself is never in the site's code. The check
+  // runs in the browser, so it keeps visitors from the button but is not strong security.
+  const EXPORT_KEY = { salt: 'acf241d29d962a7f68e1e4c821f467b0', hash: '6d41327d0c0e33fa2b4ad9fd697c374e8df8fc9940e5d3ac5b266c0531191a42', iterations: 310000 };
+  const root = document.documentElement;
+  const dlg = document.querySelector('.export-dialog');
+  const pin = dlg.querySelector('input[type=password]');
+  const pinError = dlg.querySelector('.export-error');
+  const toHex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+  const fromHex = h => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
+  const passwordOk = async value => {
+    if (!window.crypto || !crypto.subtle) return false;
+    const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(value), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits(
+      { name: 'PBKDF2', hash: 'SHA-256', salt: fromHex(EXPORT_KEY.salt), iterations: EXPORT_KEY.iterations }, key, 256);
+    return toHex(bits) === EXPORT_KEY.hash;
+  };
+
+  // Parts that only the PDF shows: emails in the header, research
+  // topics as one line, and the † key without the screen-only hints.
+  let exportBuilt = false;
+  const buildExport = () => {
+    if (exportBuilt) return;
+    exportBuilt = true;
+    revealEmails();
+    const line = document.querySelector('.export-contact');
+    [...contact.querySelectorAll('.email-list a')].reverse().forEach(a => {
+      const mail = a.cloneNode(true);
+      mail.prepend(Object.assign(document.createElement('i'), { className: 'fa-solid fa-envelope' }));
+      line.prepend(mail);
+    });
+
+    const colon = root.lang.startsWith('en') ? ': ' : '：';
+    const topics = Object.assign(document.createElement('p'), { className: 'export-only export-topics' });
+    topics.append(Object.assign(document.createElement('b'), { textContent: panel.querySelector('.topic-state b').textContent + colon }),
+      [...document.querySelectorAll('.topic')].map(t => t.textContent).join(' · '));
+    document.querySelector('#about .tags').after(topics);
+
+    // Software links: print a short, readable address after each label (skip very long ones)
+    document.querySelectorAll('#software .card-links a').forEach(a => {
+      const url = a.getAttribute('href').replace(/^https?:\/\//, '');
+      if (url.length <= 45) a.append(Object.assign(document.createElement('span'), { className: 'export-url', textContent: colon + url }));
+    });
+
+    const key = document.querySelector('#publications .corr-key');
+    if (key) document.querySelector('#publications > .note').after(
+      Object.assign(document.createElement('p'), { className: 'export-only export-key', textContent: key.textContent }));
+  };
+
+  const exportCV = () => {
+    buildExport();
+    const title = document.title;
+    const code = { en: 'EN', zh: 'ZH', ja: 'JA' }[root.lang.slice(0, 2)] || 'EN';
+    root.classList.add('exporting');
+    document.title = 'CV_Mia_Yang_Ang_' + code;   // the browser suggests this as the PDF file name
+    const done = () => {
+      root.classList.remove('exporting');
+      document.title = title;
+      removeEventListener('afterprint', done);
+    };
+    addEventListener('afterprint', done);
+    print();
+  };
+
+  let unlocked = false;   // asked once per visit
+  document.querySelector('.export-btn').addEventListener('click', () => {
+    pin.value = '';
+    pinError.hidden = true;
+    dlg.querySelector('.field').hidden = unlocked;
+    dlg.showModal();
+    (unlocked ? dlg.querySelector('.btn-export') : pin).focus();
+  });
+  dlg.querySelector('.btn-cancel').addEventListener('click', () => dlg.close());
+  dlg.querySelector('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!unlocked) {
+      if (!(await passwordOk(pin.value))) { pinError.hidden = false; pin.select(); return; }
+      unlocked = true;
+    }
+    pin.value = '';
+    dlg.close();
+    setTimeout(exportCV, 60);   // let the box close before the print window opens
+  });
+
   // Print / Save as PDF: show everything.
   window.addEventListener('beforeprint', () => {
     document.querySelectorAll('details').forEach(d => d.open = true);
     sections.forEach(s => s.classList.add('in'));
     revealEmails();
+    if (root.classList.contains('exporting')) buildExport();
   });
