@@ -58,6 +58,9 @@
     color: var(--yellow); font-size: .88rem; line-height: 1.65; letter-spacing: .04em; font-weight: 500;
   }
   .role { margin: 16px 0 0; font-weight: 600; }
+  h1 .name-en { display: block; margin-top: 6px; font-size: 1.05rem; font-weight: 500; letter-spacing: .02em; color: rgba(255,255,255,.78); }
+  html:lang(zh) h1, html:lang(ja) h1 { letter-spacing: .06em; }
+  html:lang(zh) h1 .name-en, html:lang(ja) h1 .name-en { letter-spacing: .02em; }
   .role { text-wrap: balance; }
   .role span { white-space: nowrap; }
   .links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
