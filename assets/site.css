@@ -358,13 +358,15 @@
   html:lang(zh) { --sans: Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; --serif: var(--sans); }
   .profile { position: relative; }
   .lang-switch {
-    position: absolute; top: -30px; right: 0;
-    display: inline-flex; align-items: center; gap: 6px;
-    padding: 4px 11px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px;
-    background: rgba(255,255,255,.07); color: #fff; font-size: .8rem; text-decoration: none;
-    transition: border-color .2s, background .2s;
+    position: absolute; top: -32px; right: 0;
+    display: inline-flex; align-items: center; gap: 2px; padding: 3px;
+    border: 1px solid rgba(255,255,255,.25); border-radius: 999px;
+    background: rgba(255,255,255,.07); font-size: .8rem;
   }
-  .lang-switch:hover { border-color: var(--yellow); background: rgba(255,255,255,.12); }
-  .lang-switch i { color: var(--yellow); }
+  .lang-switch i { color: var(--yellow); margin: 0 4px 0 6px; }
+  .lang-switch a, .lang-current { padding: 3px 11px; border-radius: 999px; line-height: 1.4; }
+  .lang-switch a { color: #fff; text-decoration: none; transition: background .2s; }
+  .lang-switch a:hover { background: rgba(255,255,255,.16); }
+  .lang-current { background: var(--yellow); color: var(--navy); font-weight: 600; }
   @media (max-width: 900px) { .lang-switch { top: 12px; right: 12px; } }
   @media print { .lang-switch { display: none; } }
