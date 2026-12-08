@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f2f6b'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='bold' font-size='26' fill='%23f5b700' text-anchor='middle'%3EMY%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="../assets/site.css?v=20261208">
+<link rel="stylesheet" href="../assets/site.css?v=20261208b">
 </head>
 <body>
 <div class="layout">
@@ -76,14 +76,15 @@
     <nav class="toc" aria-label="页面导航">
       <ul>
         <li><a href="#about">关于我</a></li>
+        <li><a href="#featured">代表性工作</a></li>
         <li><a href="#expertise">专业领域</a></li>
+        <li><a href="#teaching">教学与学生指导</a></li>
+        <li><a href="#talks">学术报告与研讨会</a></li>
         <li><a href="#appointments">任职经历</a></li>
         <li><a href="#education">教育背景</a></li>
         <li><a href="#publications">学术发表</a></li>
         <li><a href="#software">软件与数据库</a></li>
         <li><a href="#grants">科研项目与奖学金</a></li>
-        <li><a href="#teaching">教学与学生指导</a></li>
-        <li><a href="#talks">学术报告与研讨会</a></li>
         <li><a href="#service">学术服务与学会</a></li>
         <li><a href="#contact">联系方式</a></li>
       </ul>
@@ -108,6 +109,49 @@
           <span class="icon"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></span>
           <div><b>研究方向</b><p>将鼠标悬停或点击上方主题，了解更多。</p></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED WORK ===================== -->
+    <section id="featured">
+      <h2>代表性工作</h2>
+      <p class="note">用通俗的语言，介绍五个项目及其意义。</p>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span><span class="kicker">基因组流行病学</span></div>
+          <h3>追踪“超级细菌”</h3>
+          <p class="hook">追踪超级细菌如何在医院之间传播。</p>
+          <p>MRSA 是一种对多种抗生素耐药的金黄色葡萄球菌。解读它的基因组，可以看到菌株如何在医院之间、在东南亚各地传播，以及为什么某些菌株会取而代之。</p>
+          <div class="feature-links"><a href="https://doi.org/10.3390/tropicalmed7120438" target="_blank" rel="noopener noreferrer">东南亚研究 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://doi.org/10.1016/j.ijmm.2024.151638" target="_blank" rel="noopener noreferrer">医院研究 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-laptop-medical" aria-hidden="true"></i></span><span class="kicker">开源工具</span></div>
+          <h3>AMRColab</h3>
+          <p class="hook">无需编程，也能检测抗生素耐药性。</p>
+          <p>一个在 Google Colab 中运行的免费工具，可在细菌基因组中找出抗生素耐药基因，让学生、临床人员和没有程序员的实验室也能自行完成分析。</p>
+          <div class="feature-links"><a href="https://github.com/amrcolab/AMRColab" target="_blank" rel="noopener noreferrer">试用 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://doi.org/10.1099/mgen.0.001308" target="_blank" rel="noopener noreferrer">阅读论文 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></span><span class="kicker">AI 赋能科学</span></div>
+          <h3>可信赖的 AI 智能体</h3>
+          <p class="hook">让 AI 完成分析，每一步都可核查。</p>
+          <p>AI 智能体如今已能自主规划并运行完整的分析流程。这项工作提出了如何让每一步可追溯、每个结果经过验证，再让科学家放心使用。</p>
+          <div class="feature-links"><a href="https://doi.org/10.3390/biology15171537" target="_blank" rel="noopener noreferrer">阅读论文 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-dna" aria-hidden="true"></i></span><span class="kicker">人类遗传学</span></div>
+          <h3>肥胖背后的基因</h3>
+          <p class="hook">找出真正驱动肥胖的基因。</p>
+          <p>大型遗传研究发现数百个与肥胖相关的 DNA 区域，却很少能指出究竟是哪个基因在起作用。整合多种数据来源，可以将范围缩小到可能的致病基因和潜在药物靶点。</p>
+          <div class="feature-links"><a href="https://doi.org/10.1038/s10038-023-01189-3" target="_blank" rel="noopener noreferrer">阅读论文 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></span><span class="kicker">环境与健康</span></div>
+          <h3>城市空气中的微生物</h3>
+          <p class="hook">描绘我们呼吸的空气中的微生物。</p>
+          <p>对马来西亚巴生谷交通繁忙的城市中心空气中的细菌进行基线调查，并参与一项区域项目，研究气候变化如何影响东南亚的空气传播健康风险。</p>
+          <div class="feature-links"><a href="https://doi.org/10.1128/mra.00477-26" target="_blank" rel="noopener noreferrer">阅读论文 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://www.apn-gcr.org/project/airborne-microbiome-monitoring-and-climate-driven-risk-assessment-for-human-health-in-southeast-asia/" target="_blank" rel="noopener noreferrer">区域项目 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
       </div>
     </section>
 
@@ -140,6 +184,106 @@
           <div><h4>精准医学、生物标志物与药物研发</h4><p>计算生物标志物发现，以及面向转化研究的整合分析。</p></div>
         </div>
       </div>
+    </section>
+
+    <!-- ===================== TEACHING ===================== -->
+    <section id="teaching">
+      <h2>教学与学生指导</h2>
+
+      <h3>授课课程</h3>
+      <div class="cards">
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/sunway.png" alt="" width="42" height="42"><h4>马来西亚双威大学</h4></div>
+          <ul class="courses">
+            <li>人工智能基础与应用</li>
+            <li>基础生物统计学</li>
+            <li>生物信息学</li>
+            <li>生物医学科学前沿专题</li>
+            <li>研究方法论</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/msu.png" alt="" width="42" height="42"><h4>马来西亚管理与科学大学</h4></div>
+          <ul class="courses">
+            <li>生物信息学 II</li>
+            <li>生物信息学数据处理</li>
+            <li>序列与结构分析</li>
+            <li>系统生物学</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/henan.png" alt="" width="42" height="42"><h4>河南中医药大学</h4></div>
+          <ul class="courses">
+            <li>药学生物信息学</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/unair.png" alt="" width="42" height="42"><h4>印度尼西亚艾尔朗加大学（受邀兼职授课）</h4></div>
+          <ul class="courses">
+            <li>大型藻类与微藻生物技术中的生物信息学方法</li>
+            <li>大型藻类与微藻次生代谢产物生物勘探的多组学方法</li>
+            <li>解析大型藻类与微藻代谢的系统生物学方法</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>学生指导</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">Liu Zuoliang<span class="badge gold">博士</span></span><span class="when">2024 – 至今</span><span class="sub">联合导师 &middot; 马来西亚管理与科学大学</span><div class="detail"><p>Comprehensive analysis of colorectal cancer pathways in patients from Sichuan, China using transcriptomics and metagenomics approaches.</p></div></li>
+        <li class="entry"><span class="title">Arun Raj<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>Comparative genomic analysis of food-borne and clinical <i>Staphylococcus aureus</i> to assess zoonotic potential.</p></div></li>
+        <li class="entry"><span class="title">Bhavyasri Rajesh<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i> USA300 vs. commensal lineages to identify fitness and virulence determinants.</p></div></li>
+        <li class="entry"><span class="title">Najla Ali Ahmed Al-Homeidy<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>A comparative genomic study of multidrug-resistance clusters across <i>Staphylococcus aureus</i> clonal complexes.</p></div></li>
+        <li class="entry"><span class="title">Nandinisree Thevar A/P Raja<span class="badge">学士</span></span><span class="when">2025 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚管理与科学大学</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i>. <a href="https://doi.org/10.13140/RG.2.2.14806.51524" target="_blank" rel="noopener noreferrer">报告</a></p></div></li>
+        <li class="entry"><span class="title">Zhang Hongji<span class="badge">学士</span></span><span class="when">2025 &middot; 已完成</span><span class="sub">主导师 &middot; 中国 河南中医药大学</span><div class="detail"><p>Attitudes of older Chinese adults toward Lily (<i>Lilium</i> spp.) use in Alzheimer's disease management.</p></div></li>
+      </ul>
+    </section>
+
+    <!-- ===================== TALKS ===================== -->
+    <section id="talks">
+      <h2>学术报告与研讨会</h2>
+      <h3>学术报告与展示</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">生物信息学方法在微生物学中的应用<span class="badge gold">特邀讲座</span></span><span class="when">2026 年 9 月</span><span class="sub">印度尼西亚艾尔朗加大学（线上）</span></li>
+        <li class="entry"><span class="title">Let’s Talk Science<span class="badge gold">特邀讲者</span></span><span class="when">2026 年 6 月</span><span class="sub">马来西亚基因组与疫苗研究所（MGVI），马来西亚国家生物技术研究院（NIBM）</span></li>
+        <li class="entry"><span class="title">NCGM 研究所夏季研讨会<span class="badge muted">墙报</span></span><span class="when">2023 年 7 月</span><span class="sub">日本</span></li>
+        <li class="entry"><span class="title">日本人类遗传学会第 67 届年会<span class="badge muted">墙报</span></span><span class="when">2022 年 12 月</span><span class="sub">日本</span></li>
+      </ul>
+      <details class="more">
+        <summary><span class="closed">显示更早的 4 项</span><span class="opened">收起</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <ul class="entries">
+          <li class="entry"><span class="title">RECOMB/ISCB Conference on Regulatory &amp; Systems Genomics (RSGDREAM 2022)<span class="badge muted">墙报</span></span><span class="when">2022 年 11 月</span><span class="sub">美国（线上）</span></li>
+          <li class="entry"><span class="title">国际生物信息学研讨会（InSyB）<span class="badge muted">墙报</span></span><span class="when">2018 年 12 月</span><span class="sub">马来西亚</span></li>
+          <li class="entry"><span class="title">2018 国际消化疾病论坛（IDDF）<span class="badge muted">2 篇摘要</span></span><span class="when">2018 年 6 月</span><span class="sub">中国香港 &middot; 发表于 <i>Gut</i>, 67(Suppl 2), A11 与 A13</span></li>
+          <li class="entry"><span class="title">第二届科技研究研究生会议<span class="badge muted">墙报</span></span><span class="when">2013 年 12 月</span><span class="sub">马来西亚</span></li>
+        </ul>
+      </details>
+
+      <h3>研讨会与培训</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">2026 马来西亚微生物组会议（MMM）暨双威微生物组中心（SUMC）启动仪式<span class="badge muted">组织者</span></span><span class="when">2026 年 10 月</span><span class="sub">马来西亚双威大学</span><div class="actions"><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026" target="_blank" rel="noopener noreferrer">活动页面 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026/organising-committee" target="_blank" rel="noopener noreferrer">组织委员会 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">耐药性监测应用基因组生物信息学短期课程<span class="badge muted">培训讲师</span></span><span class="when">2025 年 7 月</span><span class="sub">菲律宾 University of Santo Tomas &middot; 马来西亚</span></li>
+        <li class="entry"><span class="title">2025 MSU 健康科学周<span class="badge muted">组织者</span></span><span class="when">2025 年 7 月</span><span class="sub">马来西亚</span></li>
+        <li class="entry"><span class="title">生物信息学数据管理与编程入门短期课程<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2025 年 5 月</span><span class="sub">马来西亚</span></li>
+        <li class="entry"><span class="title">第 23 届 iMPaCHS 研讨会<span class="badge muted">组织者</span></span><span class="when">2025 年 2 月</span><span class="sub">马来西亚管理与科学大学</span></li>
+      </ul>
+      <details class="more">
+        <summary><span class="closed">显示更早的 6 项</span><span class="opened">收起</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <ul class="entries">
+          <li class="entry"><span class="title">基因组分析与抗微生物药物耐药性短期课程<span class="badge muted">培训讲师</span></span><span class="when">2024 年 10 月</span><span class="sub">菲律宾 University of the Immaculate Conception &middot; 马来西亚</span></li>
+          <li class="entry"><span class="title">hAMRonization 2.0 线上研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2023 年 4 月</span><span class="sub">日本（线上）</span></li>
+          <li class="entry"><span class="title">hAMRonization 线上研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2022 年 4 月</span><span class="sub">日本（线上）</span></li>
+          <li class="entry"><span class="title">RNA-Seq 高通量测序数据分析研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2018 年 11 月</span><span class="sub">马来西亚</span></li>
+          <li class="entry"><span class="title">第 8 届分子医学区域会议（RCMM）暨第 4 届全国癌症研究会议<span class="badge muted">组织者</span></span><span class="when">2018 年 9 月</span><span class="sub">马来西亚</span></li>
+          <li class="entry"><span class="title">第 7 届分子医学区域会议（RCMM）暨全国癌症研究会议<span class="badge muted">组织者</span></span><span class="when">2017 年 11 月</span><span class="sub">马来西亚</span></li>
+        </ul>
+      </details>
+
+      <h3>科普写作</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">Democratising Bioinformatics! Breaking the Bioinformatics Barrier in AMR Genome Analysis<span class="badge gold">博客文章</span></span><span class="when">2024 年 11 月</span><span class="sub">微生物学会（Microbiology Society）&middot; 与 AMRColab 团队合著</span><div class="actions"><a class="pill-link" href="https://microbiologysociety.org/resource/democratising-bioinformatics-breaking-the-bioinformatics-barrier-in-amr-genome-analysis.html" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">Galaxy@UMBI-HPC: The Answer to Omics Big Data<span class="badge gold">新闻文章</span></span><span class="when">2018 年 6 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; 与 Hui-min Neoh 合著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/galaxyumbi-hpc-the-answer-to-omics-big-data/" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">High Performance Computing (HPC) at UMBI: Providing Researchers with Computing Power for Big Data Analytics<span class="badge gold">新闻文章</span></span><span class="when">2017 年 8 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; 与 Zainal Azmir Ramli、A Rahman A Jamal 合著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/high-performance-computing-hpc-umbi-providing-researchers-computing-power-big-data-analytics/" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+      </ul>
     </section>
 
     <!-- ===================== APPOINTMENTS ===================== -->
@@ -359,106 +503,6 @@
       </ul>
     </section>
 
-    <!-- ===================== TEACHING ===================== -->
-    <section id="teaching">
-      <h2>教学与学生指导</h2>
-
-      <h3>授课课程</h3>
-      <div class="cards">
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/sunway.png" alt="" width="42" height="42"><h4>马来西亚双威大学</h4></div>
-          <ul class="courses">
-            <li>人工智能基础与应用</li>
-            <li>基础生物统计学</li>
-            <li>生物信息学</li>
-            <li>生物医学科学前沿专题</li>
-            <li>研究方法论</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/msu.png" alt="" width="42" height="42"><h4>马来西亚管理与科学大学</h4></div>
-          <ul class="courses">
-            <li>生物信息学 II</li>
-            <li>生物信息学数据处理</li>
-            <li>序列与结构分析</li>
-            <li>系统生物学</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/henan.png" alt="" width="42" height="42"><h4>河南中医药大学</h4></div>
-          <ul class="courses">
-            <li>药学生物信息学</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/unair.png" alt="" width="42" height="42"><h4>印度尼西亚艾尔朗加大学（受邀兼职授课）</h4></div>
-          <ul class="courses">
-            <li>大型藻类与微藻生物技术中的生物信息学方法</li>
-            <li>大型藻类与微藻次生代谢产物生物勘探的多组学方法</li>
-            <li>解析大型藻类与微藻代谢的系统生物学方法</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>学生指导</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">Liu Zuoliang<span class="badge gold">博士</span></span><span class="when">2024 – 至今</span><span class="sub">联合导师 &middot; 马来西亚管理与科学大学</span><div class="detail"><p>Comprehensive analysis of colorectal cancer pathways in patients from Sichuan, China using transcriptomics and metagenomics approaches.</p></div></li>
-        <li class="entry"><span class="title">Arun Raj<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>Comparative genomic analysis of food-borne and clinical <i>Staphylococcus aureus</i> to assess zoonotic potential.</p></div></li>
-        <li class="entry"><span class="title">Bhavyasri Rajesh<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i> USA300 vs. commensal lineages to identify fitness and virulence determinants.</p></div></li>
-        <li class="entry"><span class="title">Najla Ali Ahmed Al-Homeidy<span class="badge">学士</span></span><span class="when">2026 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚双威大学</span><div class="detail"><p>A comparative genomic study of multidrug-resistance clusters across <i>Staphylococcus aureus</i> clonal complexes.</p></div></li>
-        <li class="entry"><span class="title">Nandinisree Thevar A/P Raja<span class="badge">学士</span></span><span class="when">2025 &middot; 已完成</span><span class="sub">主导师 &middot; 马来西亚管理与科学大学</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i>. <a href="https://doi.org/10.13140/RG.2.2.14806.51524" target="_blank" rel="noopener noreferrer">报告</a></p></div></li>
-        <li class="entry"><span class="title">Zhang Hongji<span class="badge">学士</span></span><span class="when">2025 &middot; 已完成</span><span class="sub">主导师 &middot; 中国 河南中医药大学</span><div class="detail"><p>Attitudes of older Chinese adults toward Lily (<i>Lilium</i> spp.) use in Alzheimer's disease management.</p></div></li>
-      </ul>
-    </section>
-
-    <!-- ===================== TALKS ===================== -->
-    <section id="talks">
-      <h2>学术报告与研讨会</h2>
-      <h3>学术报告与展示</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">生物信息学方法在微生物学中的应用<span class="badge gold">特邀讲座</span></span><span class="when">2026 年 9 月</span><span class="sub">印度尼西亚艾尔朗加大学（线上）</span></li>
-        <li class="entry"><span class="title">Let’s Talk Science<span class="badge gold">特邀讲者</span></span><span class="when">2026 年 6 月</span><span class="sub">马来西亚基因组与疫苗研究所（MGVI），马来西亚国家生物技术研究院（NIBM）</span></li>
-        <li class="entry"><span class="title">NCGM 研究所夏季研讨会<span class="badge muted">墙报</span></span><span class="when">2023 年 7 月</span><span class="sub">日本</span></li>
-        <li class="entry"><span class="title">日本人类遗传学会第 67 届年会<span class="badge muted">墙报</span></span><span class="when">2022 年 12 月</span><span class="sub">日本</span></li>
-      </ul>
-      <details class="more">
-        <summary><span class="closed">显示更早的 4 项</span><span class="opened">收起</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
-        <ul class="entries">
-          <li class="entry"><span class="title">RECOMB/ISCB Conference on Regulatory &amp; Systems Genomics (RSGDREAM 2022)<span class="badge muted">墙报</span></span><span class="when">2022 年 11 月</span><span class="sub">美国（线上）</span></li>
-          <li class="entry"><span class="title">国际生物信息学研讨会（InSyB）<span class="badge muted">墙报</span></span><span class="when">2018 年 12 月</span><span class="sub">马来西亚</span></li>
-          <li class="entry"><span class="title">2018 国际消化疾病论坛（IDDF）<span class="badge muted">2 篇摘要</span></span><span class="when">2018 年 6 月</span><span class="sub">中国香港 &middot; 发表于 <i>Gut</i>, 67(Suppl 2), A11 与 A13</span></li>
-          <li class="entry"><span class="title">第二届科技研究研究生会议<span class="badge muted">墙报</span></span><span class="when">2013 年 12 月</span><span class="sub">马来西亚</span></li>
-        </ul>
-      </details>
-
-      <h3>研讨会与培训</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">2026 马来西亚微生物组会议（MMM）暨双威微生物组中心（SUMC）启动仪式<span class="badge muted">组织者</span></span><span class="when">2026 年 10 月</span><span class="sub">马来西亚双威大学</span><div class="actions"><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026" target="_blank" rel="noopener noreferrer">活动页面 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026/organising-committee" target="_blank" rel="noopener noreferrer">组织委员会 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">耐药性监测应用基因组生物信息学短期课程<span class="badge muted">培训讲师</span></span><span class="when">2025 年 7 月</span><span class="sub">菲律宾 University of Santo Tomas &middot; 马来西亚</span></li>
-        <li class="entry"><span class="title">2025 MSU 健康科学周<span class="badge muted">组织者</span></span><span class="when">2025 年 7 月</span><span class="sub">马来西亚</span></li>
-        <li class="entry"><span class="title">生物信息学数据管理与编程入门短期课程<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2025 年 5 月</span><span class="sub">马来西亚</span></li>
-        <li class="entry"><span class="title">第 23 届 iMPaCHS 研讨会<span class="badge muted">组织者</span></span><span class="when">2025 年 2 月</span><span class="sub">马来西亚管理与科学大学</span></li>
-      </ul>
-      <details class="more">
-        <summary><span class="closed">显示更早的 6 项</span><span class="opened">收起</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
-        <ul class="entries">
-          <li class="entry"><span class="title">基因组分析与抗微生物药物耐药性短期课程<span class="badge muted">培训讲师</span></span><span class="when">2024 年 10 月</span><span class="sub">菲律宾 University of the Immaculate Conception &middot; 马来西亚</span></li>
-          <li class="entry"><span class="title">hAMRonization 2.0 线上研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2023 年 4 月</span><span class="sub">日本（线上）</span></li>
-          <li class="entry"><span class="title">hAMRonization 线上研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2022 年 4 月</span><span class="sub">日本（线上）</span></li>
-          <li class="entry"><span class="title">RNA-Seq 高通量测序数据分析研讨会<span class="badge muted">培训讲师兼组织者</span></span><span class="when">2018 年 11 月</span><span class="sub">马来西亚</span></li>
-          <li class="entry"><span class="title">第 8 届分子医学区域会议（RCMM）暨第 4 届全国癌症研究会议<span class="badge muted">组织者</span></span><span class="when">2018 年 9 月</span><span class="sub">马来西亚</span></li>
-          <li class="entry"><span class="title">第 7 届分子医学区域会议（RCMM）暨全国癌症研究会议<span class="badge muted">组织者</span></span><span class="when">2017 年 11 月</span><span class="sub">马来西亚</span></li>
-        </ul>
-      </details>
-
-      <h3>科普写作</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">Democratising Bioinformatics! Breaking the Bioinformatics Barrier in AMR Genome Analysis<span class="badge gold">博客文章</span></span><span class="when">2024 年 11 月</span><span class="sub">微生物学会（Microbiology Society）&middot; 与 AMRColab 团队合著</span><div class="actions"><a class="pill-link" href="https://microbiologysociety.org/resource/democratising-bioinformatics-breaking-the-bioinformatics-barrier-in-amr-genome-analysis.html" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">Galaxy@UMBI-HPC: The Answer to Omics Big Data<span class="badge gold">新闻文章</span></span><span class="when">2018 年 6 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; 与 Hui-min Neoh 合著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/galaxyumbi-hpc-the-answer-to-omics-big-data/" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">High Performance Computing (HPC) at UMBI: Providing Researchers with Computing Power for Big Data Analytics<span class="badge gold">新闻文章</span></span><span class="when">2017 年 8 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; 与 Zainal Azmir Ramli、A Rahman A Jamal 合著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/high-performance-computing-hpc-umbi-providing-researchers-computing-power-big-data-analytics/" target="_blank" rel="noopener noreferrer">阅读文章 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-      </ul>
-    </section>
-
     <!-- ===================== SERVICE ===================== -->
     <section id="service">
       <h2>学术服务与学会</h2>
@@ -513,6 +557,6 @@
 
 <button type="button" class="to-top" aria-label="返回顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
-<script src="../assets/site.js?v=20261208"></script>
+<script src="../assets/site.js?v=20261208b"></script>
 </body>
 </html>
