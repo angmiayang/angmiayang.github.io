@@ -64,7 +64,7 @@
   .role { text-wrap: balance; }
   .role span { white-space: nowrap; }
   .links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 20px; }
-  .links a:first-child { grid-column: 1 / -1; }
+  .links a:first-child, .links .email-link { grid-column: 1 / -1; }
   .links a {
     display: inline-flex; align-items: center; justify-content: center; gap: 7px;
     padding: 7px 12px;
