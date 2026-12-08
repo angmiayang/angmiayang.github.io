@@ -285,6 +285,8 @@
   }
   .pubs .yr { color: var(--blue); font-weight: 600; font-size: .84rem; padding-top: 2px; font-variant-numeric: tabular-nums; }
   .pubs b { font-weight: 600; color: var(--navy); }
+  .pubs .corr { color: var(--blue); font-weight: 700; font-size: .72em; margin-left: 1px; }
+  .corr-key { white-space: nowrap; margin-left: .3em; }
   .pubs a { overflow-wrap: anywhere; }
 
   footer { border-top: 3px solid var(--yellow); padding: 20px 0 8px; color: var(--muted); font-size: .85rem; }
