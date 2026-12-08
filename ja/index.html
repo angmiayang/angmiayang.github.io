@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f2f6b'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='bold' font-size='26' fill='%23f5b700' text-anchor='middle'%3EMY%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="../assets/site.css?v=20261208">
+<link rel="stylesheet" href="../assets/site.css?v=20261208b">
 </head>
 <body>
 <div class="layout">
@@ -76,14 +76,15 @@
     <nav class="toc" aria-label="ページ内ナビゲーション">
       <ul>
         <li><a href="#about">概要</a></li>
+        <li><a href="#featured">注目の研究</a></li>
         <li><a href="#expertise">専門分野</a></li>
+        <li><a href="#teaching">教育・学生指導</a></li>
+        <li><a href="#talks">講演・ワークショップ</a></li>
         <li><a href="#appointments">職歴</a></li>
         <li><a href="#education">学歴</a></li>
         <li><a href="#publications">研究業績</a></li>
         <li><a href="#software">ソフトウェア・データベース</a></li>
         <li><a href="#grants">研究費・奨学金</a></li>
-        <li><a href="#teaching">教育・学生指導</a></li>
-        <li><a href="#talks">講演・ワークショップ</a></li>
         <li><a href="#service">学術活動・所属学会</a></li>
         <li><a href="#contact">連絡先</a></li>
       </ul>
@@ -108,6 +109,49 @@
           <span class="icon"><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></span>
           <div><b>研究テーマ</b><p>テーマにカーソルを合わせるか、タップすると詳細が表示されます。</p></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED WORK ===================== -->
+    <section id="featured">
+      <h2>注目の研究</h2>
+      <p class="note">5 つのプロジェクトとその意義を、わかりやすく紹介します。</p>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span><span class="kicker">ゲノム疫学</span></div>
+          <h3>スーパー耐性菌を追跡</h3>
+          <p class="hook">耐性菌が病院から病院へ広がる経路をたどる。</p>
+          <p>MRSA は多くの抗生物質が効かない黄色ブドウ球菌です。ゲノムを読み解くことで、菌株が病院間や東南アジア各地にどう広がり、なぜ特定の菌株が置き換わるのかが見えてきます。</p>
+          <div class="feature-links"><a href="https://doi.org/10.3390/tropicalmed7120438" target="_blank" rel="noopener noreferrer">東南アジアの研究 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://doi.org/10.1016/j.ijmm.2024.151638" target="_blank" rel="noopener noreferrer">病院での研究 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-laptop-medical" aria-hidden="true"></i></span><span class="kicker">オープンツール</span></div>
+          <h3>AMRColab</h3>
+          <p class="hook">プログラミングなしで薬剤耐性を調べる。</p>
+          <p>Google Colab 上で動く無料ツールで、細菌ゲノムから抗生物質耐性遺伝子を見つけます。学生や臨床医、プログラマーのいない研究室でも自分で解析できます。</p>
+          <div class="feature-links"><a href="https://github.com/amrcolab/AMRColab" target="_blank" rel="noopener noreferrer">試してみる <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://doi.org/10.1099/mgen.0.001308" target="_blank" rel="noopener noreferrer">論文を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></span><span class="kicker">科学のための AI</span></div>
+          <h3>信頼できる AI エージェント</h3>
+          <p class="hook">AI に解析を任せても、すべての手順を検証できる。</p>
+          <p>AI エージェントは解析パイプライン全体を自ら計画・実行できるようになりました。本研究は、各手順を追跡可能にし、結果を検証してから科学者が利用するための方法を示します。</p>
+          <div class="feature-links"><a href="https://doi.org/10.3390/biology15171537" target="_blank" rel="noopener noreferrer">論文を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-dna" aria-hidden="true"></i></span><span class="kicker">ヒト遺伝学</span></div>
+          <h3>肥満に関わる遺伝子</h3>
+          <p class="hook">肥満を本当に左右する遺伝子を突き止める。</p>
+          <p>大規模な遺伝研究で肥満に関わる DNA 領域が数百見つかっていますが、どの遺伝子が原因なのかはほとんどわかっていません。多様なデータを統合することで、原因となりうる遺伝子と創薬標的の候補を絞り込みます。</p>
+          <div class="feature-links"><a href="https://doi.org/10.1038/s10038-023-01189-3" target="_blank" rel="noopener noreferrer">論文を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="feature">
+          <div class="feature-top"><span class="icon"><i class="fa-solid fa-wind" aria-hidden="true"></i></span><span class="kicker">環境と健康</span></div>
+          <h3>都市の空気中の微生物</h3>
+          <p class="hook">私たちが吸う空気の微生物を調べる。</p>
+          <p>マレーシア・クランバレーの交通量の多い都市中心部で、空気中の細菌のベースライン調査を行いました。あわせて、気候変動が東南アジアの空気由来の健康リスクにどう影響するかを調べる地域プロジェクトにも参加しています。</p>
+          <div class="feature-links"><a href="https://doi.org/10.1128/mra.00477-26" target="_blank" rel="noopener noreferrer">論文を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a href="https://www.apn-gcr.org/project/airborne-microbiome-monitoring-and-climate-driven-risk-assessment-for-human-health-in-southeast-asia/" target="_blank" rel="noopener noreferrer">地域プロジェクト <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
       </div>
     </section>
 
@@ -140,6 +184,106 @@
           <div><h4>精密医療・バイオマーカー・創薬</h4><p>計算科学的なバイオマーカー探索と、トランスレーショナル研究のための統合解析。</p></div>
         </div>
       </div>
+    </section>
+
+    <!-- ===================== TEACHING ===================== -->
+    <section id="teaching">
+      <h2>教育・学生指導</h2>
+
+      <h3>担当科目</h3>
+      <div class="cards">
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/sunway.png" alt="" width="42" height="42"><h4>サンウェイ大学（マレーシア）</h4></div>
+          <ul class="courses">
+            <li>AI の基礎と応用</li>
+            <li>基礎生物統計学</li>
+            <li>バイオインフォマティクス</li>
+            <li>生物医科学の最新トピック</li>
+            <li>研究方法論</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/msu.png" alt="" width="42" height="42"><h4>マネジメント・アンド・サイエンス大学（マレーシア）</h4></div>
+          <ul class="courses">
+            <li>バイオインフォマティクス II</li>
+            <li>バイオインフォマティクス データ処理</li>
+            <li>配列・構造解析</li>
+            <li>システム生物学</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/henan.png" alt="" width="42" height="42"><h4>河南中医薬大学（中国）</h4></div>
+          <ul class="courses">
+            <li>薬学のためのバイオインフォマティクス</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-head"><img class="card-logo" src="../logos/unair.png" alt="" width="42" height="42"><h4>アイルランガ大学（インドネシア、招へい講義）</h4></div>
+          <ul class="courses">
+            <li>大型藻類・微細藻類バイオテクノロジーにおけるバイオインフォマティクス的アプローチ</li>
+            <li>大型藻類・微細藻類の二次代謝産物探索のためのマルチオミクス的アプローチ</li>
+            <li>大型藻類・微細藻類の代謝を理解するためのシステム生物学的アプローチ</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>学生指導</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">Liu Zuoliang<span class="badge gold">博士</span></span><span class="when">2024 – 現在</span><span class="sub">副指導教員 &middot; マネジメント・アンド・サイエンス大学（マレーシア）</span><div class="detail"><p>Comprehensive analysis of colorectal cancer pathways in patients from Sichuan, China using transcriptomics and metagenomics approaches.</p></div></li>
+        <li class="entry"><span class="title">Arun Raj<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>Comparative genomic analysis of food-borne and clinical <i>Staphylococcus aureus</i> to assess zoonotic potential.</p></div></li>
+        <li class="entry"><span class="title">Bhavyasri Rajesh<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i> USA300 vs. commensal lineages to identify fitness and virulence determinants.</p></div></li>
+        <li class="entry"><span class="title">Najla Ali Ahmed Al-Homeidy<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>A comparative genomic study of multidrug-resistance clusters across <i>Staphylococcus aureus</i> clonal complexes.</p></div></li>
+        <li class="entry"><span class="title">Nandinisree Thevar A/P Raja<span class="badge">学士</span></span><span class="when">2025 &middot; 修了</span><span class="sub">主指導教員 &middot; マネジメント・アンド・サイエンス大学（マレーシア）</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i>. <a href="https://doi.org/10.13140/RG.2.2.14806.51524" target="_blank" rel="noopener noreferrer">報告書</a></p></div></li>
+        <li class="entry"><span class="title">Zhang Hongji<span class="badge">学士</span></span><span class="when">2025 &middot; 修了</span><span class="sub">主指導教員 &middot; 河南中医薬大学（中国）</span><div class="detail"><p>Attitudes of older Chinese adults toward Lily (<i>Lilium</i> spp.) use in Alzheimer's disease management.</p></div></li>
+      </ul>
+    </section>
+
+    <!-- ===================== TALKS ===================== -->
+    <section id="talks">
+      <h2>講演・ワークショップ</h2>
+      <h3>講演・発表</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">微生物学におけるバイオインフォマティクス的アプローチの応用<span class="badge gold">招待講義</span></span><span class="when">2026 年 9 月</span><span class="sub">アイルランガ大学（インドネシア、オンライン）</span></li>
+        <li class="entry"><span class="title">Let’s Talk Science<span class="badge gold">招待講演</span></span><span class="when">2026 年 6 月</span><span class="sub">マレーシア・ゲノム・ワクチン研究所（MGVI）、マレーシア国立バイオテクノロジー研究所（NIBM）</span></li>
+        <li class="entry"><span class="title">NCGM 研究所 サマーリトリート・シンポジウム<span class="badge muted">ポスター</span></span><span class="when">2023 年 7 月</span><span class="sub">日本</span></li>
+        <li class="entry"><span class="title">日本人類遺伝学会 第 67 回大会<span class="badge muted">ポスター</span></span><span class="when">2022 年 12 月</span><span class="sub">日本</span></li>
+      </ul>
+      <details class="more">
+        <summary><span class="closed">以前の 4 件を表示</span><span class="opened">閉じる</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <ul class="entries">
+          <li class="entry"><span class="title">RECOMB/ISCB Conference on Regulatory &amp; Systems Genomics (RSGDREAM 2022)<span class="badge muted">ポスター</span></span><span class="when">2022 年 11 月</span><span class="sub">米国（オンライン）</span></li>
+          <li class="entry"><span class="title">バイオインフォマティクス国際シンポジウム（InSyB）<span class="badge muted">ポスター</span></span><span class="when">2018 年 12 月</span><span class="sub">マレーシア</span></li>
+          <li class="entry"><span class="title">国際消化器疾患フォーラム（IDDF）2018<span class="badge muted">抄録 2 件</span></span><span class="when">2018 年 6 月</span><span class="sub">香港 &middot; <i>Gut</i>, 67(Suppl 2), A11・A13 に掲載</span></li>
+          <li class="entry"><span class="title">第 2 回 科学技術研究 大学院生会議<span class="badge muted">ポスター</span></span><span class="when">2013 年 12 月</span><span class="sub">マレーシア</span></li>
+        </ul>
+      </details>
+
+      <h3>ワークショップ・研修</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">マレーシア・マイクロバイオーム会議（MMM）2026・サンウェイ・マイクロバイオームセンター（SUMC）開設記念<span class="badge muted">主催</span></span><span class="when">2026 年 10 月</span><span class="sub">サンウェイ大学（マレーシア）</span><div class="actions"><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026" target="_blank" rel="noopener noreferrer">イベントページ <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026/organising-committee" target="_blank" rel="noopener noreferrer">組織委員会 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">薬剤耐性サーベイランスのための応用ゲノム・バイオインフォマティクス短期講座<span class="badge muted">講師</span></span><span class="when">2025 年 7 月</span><span class="sub">University of Santo Tomas（フィリピン）&middot; マレーシア</span></li>
+        <li class="entry"><span class="title">MSU ヘルスサイエンス・ウィーク 2025<span class="badge muted">主催</span></span><span class="when">2025 年 7 月</span><span class="sub">マレーシア</span></li>
+        <li class="entry"><span class="title">バイオインフォマティクスのデータ管理・プログラミング入門 短期講座<span class="badge muted">講師・主催</span></span><span class="when">2025 年 5 月</span><span class="sub">マレーシア</span></li>
+        <li class="entry"><span class="title">第 23 回 iMPaCHS シンポジウム<span class="badge muted">主催</span></span><span class="when">2025 年 2 月</span><span class="sub">マネジメント・アンド・サイエンス大学（マレーシア）</span></li>
+      </ul>
+      <details class="more">
+        <summary><span class="closed">以前の 6 件を表示</span><span class="opened">閉じる</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <ul class="entries">
+          <li class="entry"><span class="title">ゲノム解析と薬剤耐性 短期講座<span class="badge muted">講師</span></span><span class="when">2024 年 10 月</span><span class="sub">University of the Immaculate Conception（フィリピン）&middot; マレーシア</span></li>
+          <li class="entry"><span class="title">hAMRonization 2.0 オンラインワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2023 年 4 月</span><span class="sub">日本（オンライン）</span></li>
+          <li class="entry"><span class="title">hAMRonization オンラインワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2022 年 4 月</span><span class="sub">日本（オンライン）</span></li>
+          <li class="entry"><span class="title">RNA-Seq NGS データ解析ワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2018 年 11 月</span><span class="sub">マレーシア</span></li>
+          <li class="entry"><span class="title">第 8 回 分子医学地域会議（RCMM）・第 4 回 全国がん研究会議<span class="badge muted">主催</span></span><span class="when">2018 年 9 月</span><span class="sub">マレーシア</span></li>
+          <li class="entry"><span class="title">第 7 回 分子医学地域会議（RCMM）・全国がん研究会議<span class="badge muted">主催</span></span><span class="when">2017 年 11 月</span><span class="sub">マレーシア</span></li>
+        </ul>
+      </details>
+
+      <h3>サイエンスコミュニケーション</h3>
+      <ul class="entries">
+        <li class="entry"><span class="title">Democratising Bioinformatics! Breaking the Bioinformatics Barrier in AMR Genome Analysis<span class="badge gold">ブログ記事</span></span><span class="when">2024 年 11 月</span><span class="sub">Microbiology Society（英国微生物学会）&middot; AMRColab チームとの共著</span><div class="actions"><a class="pill-link" href="https://microbiologysociety.org/resource/democratising-bioinformatics-breaking-the-bioinformatics-barrier-in-amr-genome-analysis.html" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">Galaxy@UMBI-HPC: The Answer to Omics Big Data<span class="badge gold">ニュース記事</span></span><span class="when">2018 年 6 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; Hui-min Neoh との共著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/galaxyumbi-hpc-the-answer-to-omics-big-data/" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+        <li class="entry"><span class="title">High Performance Computing (HPC) at UMBI: Providing Researchers with Computing Power for Big Data Analytics<span class="badge gold">ニュース記事</span></span><span class="when">2017 年 8 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; Zainal Azmir Ramli、A Rahman A Jamal との共著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/high-performance-computing-hpc-umbi-providing-researchers-computing-power-big-data-analytics/" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
+      </ul>
     </section>
 
     <!-- ===================== APPOINTMENTS ===================== -->
@@ -359,106 +503,6 @@
       </ul>
     </section>
 
-    <!-- ===================== TEACHING ===================== -->
-    <section id="teaching">
-      <h2>教育・学生指導</h2>
-
-      <h3>担当科目</h3>
-      <div class="cards">
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/sunway.png" alt="" width="42" height="42"><h4>サンウェイ大学（マレーシア）</h4></div>
-          <ul class="courses">
-            <li>AI の基礎と応用</li>
-            <li>基礎生物統計学</li>
-            <li>バイオインフォマティクス</li>
-            <li>生物医科学の最新トピック</li>
-            <li>研究方法論</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/msu.png" alt="" width="42" height="42"><h4>マネジメント・アンド・サイエンス大学（マレーシア）</h4></div>
-          <ul class="courses">
-            <li>バイオインフォマティクス II</li>
-            <li>バイオインフォマティクス データ処理</li>
-            <li>配列・構造解析</li>
-            <li>システム生物学</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/henan.png" alt="" width="42" height="42"><h4>河南中医薬大学（中国）</h4></div>
-          <ul class="courses">
-            <li>薬学のためのバイオインフォマティクス</li>
-          </ul>
-        </div>
-        <div class="card">
-          <div class="card-head"><img class="card-logo" src="../logos/unair.png" alt="" width="42" height="42"><h4>アイルランガ大学（インドネシア、招へい講義）</h4></div>
-          <ul class="courses">
-            <li>大型藻類・微細藻類バイオテクノロジーにおけるバイオインフォマティクス的アプローチ</li>
-            <li>大型藻類・微細藻類の二次代謝産物探索のためのマルチオミクス的アプローチ</li>
-            <li>大型藻類・微細藻類の代謝を理解するためのシステム生物学的アプローチ</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>学生指導</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">Liu Zuoliang<span class="badge gold">博士</span></span><span class="when">2024 – 現在</span><span class="sub">副指導教員 &middot; マネジメント・アンド・サイエンス大学（マレーシア）</span><div class="detail"><p>Comprehensive analysis of colorectal cancer pathways in patients from Sichuan, China using transcriptomics and metagenomics approaches.</p></div></li>
-        <li class="entry"><span class="title">Arun Raj<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>Comparative genomic analysis of food-borne and clinical <i>Staphylococcus aureus</i> to assess zoonotic potential.</p></div></li>
-        <li class="entry"><span class="title">Bhavyasri Rajesh<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i> USA300 vs. commensal lineages to identify fitness and virulence determinants.</p></div></li>
-        <li class="entry"><span class="title">Najla Ali Ahmed Al-Homeidy<span class="badge">学士</span></span><span class="when">2026 &middot; 修了</span><span class="sub">主指導教員 &middot; サンウェイ大学（マレーシア）</span><div class="detail"><p>A comparative genomic study of multidrug-resistance clusters across <i>Staphylococcus aureus</i> clonal complexes.</p></div></li>
-        <li class="entry"><span class="title">Nandinisree Thevar A/P Raja<span class="badge">学士</span></span><span class="when">2025 &middot; 修了</span><span class="sub">主指導教員 &middot; マネジメント・アンド・サイエンス大学（マレーシア）</span><div class="detail"><p>Comparative genomics of <i>Staphylococcus aureus</i>. <a href="https://doi.org/10.13140/RG.2.2.14806.51524" target="_blank" rel="noopener noreferrer">報告書</a></p></div></li>
-        <li class="entry"><span class="title">Zhang Hongji<span class="badge">学士</span></span><span class="when">2025 &middot; 修了</span><span class="sub">主指導教員 &middot; 河南中医薬大学（中国）</span><div class="detail"><p>Attitudes of older Chinese adults toward Lily (<i>Lilium</i> spp.) use in Alzheimer's disease management.</p></div></li>
-      </ul>
-    </section>
-
-    <!-- ===================== TALKS ===================== -->
-    <section id="talks">
-      <h2>講演・ワークショップ</h2>
-      <h3>講演・発表</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">微生物学におけるバイオインフォマティクス的アプローチの応用<span class="badge gold">招待講義</span></span><span class="when">2026 年 9 月</span><span class="sub">アイルランガ大学（インドネシア、オンライン）</span></li>
-        <li class="entry"><span class="title">Let’s Talk Science<span class="badge gold">招待講演</span></span><span class="when">2026 年 6 月</span><span class="sub">マレーシア・ゲノム・ワクチン研究所（MGVI）、マレーシア国立バイオテクノロジー研究所（NIBM）</span></li>
-        <li class="entry"><span class="title">NCGM 研究所 サマーリトリート・シンポジウム<span class="badge muted">ポスター</span></span><span class="when">2023 年 7 月</span><span class="sub">日本</span></li>
-        <li class="entry"><span class="title">日本人類遺伝学会 第 67 回大会<span class="badge muted">ポスター</span></span><span class="when">2022 年 12 月</span><span class="sub">日本</span></li>
-      </ul>
-      <details class="more">
-        <summary><span class="closed">以前の 4 件を表示</span><span class="opened">閉じる</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
-        <ul class="entries">
-          <li class="entry"><span class="title">RECOMB/ISCB Conference on Regulatory &amp; Systems Genomics (RSGDREAM 2022)<span class="badge muted">ポスター</span></span><span class="when">2022 年 11 月</span><span class="sub">米国（オンライン）</span></li>
-          <li class="entry"><span class="title">バイオインフォマティクス国際シンポジウム（InSyB）<span class="badge muted">ポスター</span></span><span class="when">2018 年 12 月</span><span class="sub">マレーシア</span></li>
-          <li class="entry"><span class="title">国際消化器疾患フォーラム（IDDF）2018<span class="badge muted">抄録 2 件</span></span><span class="when">2018 年 6 月</span><span class="sub">香港 &middot; <i>Gut</i>, 67(Suppl 2), A11・A13 に掲載</span></li>
-          <li class="entry"><span class="title">第 2 回 科学技術研究 大学院生会議<span class="badge muted">ポスター</span></span><span class="when">2013 年 12 月</span><span class="sub">マレーシア</span></li>
-        </ul>
-      </details>
-
-      <h3>ワークショップ・研修</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">マレーシア・マイクロバイオーム会議（MMM）2026・サンウェイ・マイクロバイオームセンター（SUMC）開設記念<span class="badge muted">主催</span></span><span class="when">2026 年 10 月</span><span class="sub">サンウェイ大学（マレーシア）</span><div class="actions"><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026" target="_blank" rel="noopener noreferrer">イベントページ <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="pill-link" href="https://sunwayuniversity.edu.my/conference/mmm-2026/organising-committee" target="_blank" rel="noopener noreferrer">組織委員会 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">薬剤耐性サーベイランスのための応用ゲノム・バイオインフォマティクス短期講座<span class="badge muted">講師</span></span><span class="when">2025 年 7 月</span><span class="sub">University of Santo Tomas（フィリピン）&middot; マレーシア</span></li>
-        <li class="entry"><span class="title">MSU ヘルスサイエンス・ウィーク 2025<span class="badge muted">主催</span></span><span class="when">2025 年 7 月</span><span class="sub">マレーシア</span></li>
-        <li class="entry"><span class="title">バイオインフォマティクスのデータ管理・プログラミング入門 短期講座<span class="badge muted">講師・主催</span></span><span class="when">2025 年 5 月</span><span class="sub">マレーシア</span></li>
-        <li class="entry"><span class="title">第 23 回 iMPaCHS シンポジウム<span class="badge muted">主催</span></span><span class="when">2025 年 2 月</span><span class="sub">マネジメント・アンド・サイエンス大学（マレーシア）</span></li>
-      </ul>
-      <details class="more">
-        <summary><span class="closed">以前の 6 件を表示</span><span class="opened">閉じる</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
-        <ul class="entries">
-          <li class="entry"><span class="title">ゲノム解析と薬剤耐性 短期講座<span class="badge muted">講師</span></span><span class="when">2024 年 10 月</span><span class="sub">University of the Immaculate Conception（フィリピン）&middot; マレーシア</span></li>
-          <li class="entry"><span class="title">hAMRonization 2.0 オンラインワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2023 年 4 月</span><span class="sub">日本（オンライン）</span></li>
-          <li class="entry"><span class="title">hAMRonization オンラインワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2022 年 4 月</span><span class="sub">日本（オンライン）</span></li>
-          <li class="entry"><span class="title">RNA-Seq NGS データ解析ワークショップ<span class="badge muted">講師・主催</span></span><span class="when">2018 年 11 月</span><span class="sub">マレーシア</span></li>
-          <li class="entry"><span class="title">第 8 回 分子医学地域会議（RCMM）・第 4 回 全国がん研究会議<span class="badge muted">主催</span></span><span class="when">2018 年 9 月</span><span class="sub">マレーシア</span></li>
-          <li class="entry"><span class="title">第 7 回 分子医学地域会議（RCMM）・全国がん研究会議<span class="badge muted">主催</span></span><span class="when">2017 年 11 月</span><span class="sub">マレーシア</span></li>
-        </ul>
-      </details>
-
-      <h3>サイエンスコミュニケーション</h3>
-      <ul class="entries">
-        <li class="entry"><span class="title">Democratising Bioinformatics! Breaking the Bioinformatics Barrier in AMR Genome Analysis<span class="badge gold">ブログ記事</span></span><span class="when">2024 年 11 月</span><span class="sub">Microbiology Society（英国微生物学会）&middot; AMRColab チームとの共著</span><div class="actions"><a class="pill-link" href="https://microbiologysociety.org/resource/democratising-bioinformatics-breaking-the-bioinformatics-barrier-in-amr-genome-analysis.html" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">Galaxy@UMBI-HPC: The Answer to Omics Big Data<span class="badge gold">ニュース記事</span></span><span class="when">2018 年 6 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; Hui-min Neoh との共著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/galaxyumbi-hpc-the-answer-to-omics-big-data/" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-        <li class="entry"><span class="title">High Performance Computing (HPC) at UMBI: Providing Researchers with Computing Power for Big Data Analytics<span class="badge gold">ニュース記事</span></span><span class="when">2017 年 8 月</span><span class="sub">UKM 医学分子生物学研究所（UMBI）&middot; Zainal Azmir Ramli、A Rahman A Jamal との共著</span><div class="actions"><a class="pill-link" href="https://www.ukm.my/umbi/news/high-performance-computing-hpc-umbi-providing-researchers-computing-power-big-data-analytics/" target="_blank" rel="noopener noreferrer">記事を読む <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></li>
-      </ul>
-    </section>
-
     <!-- ===================== SERVICE ===================== -->
     <section id="service">
       <h2>学術活動・所属学会</h2>
@@ -513,6 +557,6 @@
 
 <button type="button" class="to-top" aria-label="トップへ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
-<script src="../assets/site.js?v=20261208"></script>
+<script src="../assets/site.js?v=20261208b"></script>
 </body>
 </html>
